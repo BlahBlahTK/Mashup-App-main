@@ -1,0 +1,52 @@
+
+# Environment Variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Pytest
+.pytest_cache/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Videos/Audio Output
+*.mp3
+*.mp4
+*.zip
+*.webm
+*.wav
+
+# Temporary Files
+tmp/
+temp/
+
+# Personal Files
+resume_points.md
+ats_resume_points.md

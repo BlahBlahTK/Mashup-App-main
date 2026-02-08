@@ -1,0 +1,11 @@
+
+Flask
+Flask-Mail
+yt-dlp
+moviepy
+ffmpeg-python
+
+
+pytest
+python-dotenv
+Flask-Cors
